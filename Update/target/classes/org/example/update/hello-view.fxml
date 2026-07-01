@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="393.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.update.HelloController">
+   <children>
+      <Label layoutX="30.0" layoutY="37.0" text="Nombre:" />
+      <Label layoutX="30.0" layoutY="102.0" text="Apellido:" />
+      <TextField fx:id="txtNombre" layoutX="30.0" layoutY="63.0" promptText="nombre..." />
+      <TextField fx:id="txtApellido" layoutX="30.0" layoutY="131.0" promptText="apellido..." />
+      <TextField fx:id="txtCedula" layoutX="191.0" layoutY="98.0" promptText="cedula...." />
+      <Label layoutX="191.0" layoutY="80.0" text="Cedula:" />
+      <TableView fx:id="tableView" layoutX="14.0" layoutY="165.0" prefHeight="200.0" prefWidth="346.0">
+        <columns>
+          <TableColumn prefWidth="28.0" text="Id" />
+          <TableColumn prefWidth="106.0" text="Nombre" />
+            <TableColumn prefWidth="116.0" text="Apellido" />
+            <TableColumn prefWidth="95.0" text="Cedula" />
+        </columns>
+      </TableView>
+      <Button fx:id="btnGuardar" layoutX="191.0" layoutY="131.0" mnemonicParsing="false" onAction="#guardar" text="Guardar" />
+      <Button fx:id="btnActualizar" layoutX="265.0" layoutY="131.0" mnemonicParsing="false" onAction="#actualizar" text="Actualizar" />
+      <Label layoutX="191.0" layoutY="29.0" text="ID:" />
+      <TextField fx:id="txtId" layoutX="211.0" layoutY="25.0" prefHeight="25.0" prefWidth="39.0" promptText="ID..." />
+   </children>
+</Pane>
